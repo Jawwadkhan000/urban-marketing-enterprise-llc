@@ -1,7 +1,7 @@
 import type { Service, CaseStudy, Testimonial, Stat } from '../types';
 
 export const siteDetails = {
-  name: 'Urban Marketing Enterprise LLC',
+  name: 'Urban Market Enterprise LLC',
   abbreviation: 'UME',
   tagline: 'We Make Brands Own the City.',
   heroEyebrow: 'URBAN GROWTH AGENCY · EST. 2014',
@@ -13,9 +13,9 @@ export const siteDetails = {
     label: 'ACTIVE CAMPAIGN\nFOOTPRINT'
   },
   contact: {
-    address: '312 W Monroe St, Chicago, IL',
+    address: '1700 Northside Drive Northwest, Atlanta, GA 30318',
     email: 'hello@urbanmarketingenterprise.com',
-    phone: '(312) 555-0148'
+    phone: '(336) 866-8477'
   },
   socials: [
     { label: 'INSTAGRAM', url: '#' },

@@ -15,11 +15,11 @@ export const Footer: React.FC = () => {
         {/* Brand Column */}
         <div className="footer-col brand-col">
           <Link to="/" className="text-logo dark-theme">
-            <span className="logo-line1">URBAN MARKETING</span>
+            <span className="logo-line1">URBAN MARKET</span>
             <span className="logo-line2">ENTERPRISE LLC</span>
           </Link>
           <p className="footer-description">
-            Urban Marketing Enterprise LLC — brand strategy, media and activations for brands competing where it's loudest.
+            Urban Market Enterprise LLC — brand strategy, media and activations for brands competing where it's loudest.
           </p>
           <div className="footer-socials">
             {siteDetails.socials.map((social) => (
@@ -74,7 +74,7 @@ export const Footer: React.FC = () => {
       {/* Bottom Bar */}
       <div className="footer-bottom">
         <div className="container bottom-container">
-          <p>© 2026 Urban Marketing Enterprise LLC</p>
+          <p>© 2026 Urban Market Enterprise LLC</p>
           <div className="bottom-links">
             <Link to="/contact">Privacy</Link>
             <Link to="/contact">Terms</Link>

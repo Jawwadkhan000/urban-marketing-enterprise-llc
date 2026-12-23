@@ -28,7 +28,7 @@ export const Hero: React.FC = () => {
       <div className="hero-bg-visual">
         <img
           src="/assets/hero_bg.png"
-          alt="Urban Marketing Enterprise LLC - Urban City Editorial Visual"
+          alt="Urban Market Enterprise LLC - Urban City Editorial Visual"
           className="hero-bg-img"
           loading="eager"
           decoding="async"

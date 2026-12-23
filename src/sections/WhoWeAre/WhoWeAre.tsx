@@ -44,7 +44,7 @@ export const WhoWeAre: React.FC = () => {
           </h2>
 
           <p className="who-we-are-paragraph">
-            Urban Marketing Enterprise LLC started in 2014 with a single mural and a local retailer nobody was covering. A decade later we run integrated campaigns for national brands across twelve metros — with the same rule we started with: if it doesn't work on the block, it doesn't ship. Our team blends brand strategists, media buyers, producers and neighborhood operators. One room, one plan, one number we're accountable to.
+            Urban Market Enterprise LLC started in 2014 with a single mural and a local retailer nobody was covering. A decade later we run integrated campaigns for national brands across twelve metros — with the same rule we started with: if it doesn't work on the block, it doesn't ship. Our team blends brand strategists, media buyers, producers and neighborhood operators. One room, one plan, one number we're accountable to.
           </p>
 
           <div className="who-we-are-cta">

@@ -40,9 +40,9 @@ export const Header: React.FC = () => {
     <>
       <header className="site-header">
         <div className="header-container">
-          {/* Text Logo - Strict requirement: URBAN MARKETING / ENTERPRISE LLC */}
+          {/* Text Logo - Strict requirement: URBAN MARKET / ENTERPRISE LLC */}
           <Link to="/" className="text-logo">
-            <span className="logo-line1">URBAN MARKETING</span>
+            <span className="logo-line1">URBAN MARKET</span>
             <span className="logo-line2">ENTERPRISE LLC</span>
           </Link>
 

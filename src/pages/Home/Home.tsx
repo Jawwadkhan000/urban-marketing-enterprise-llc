@@ -9,7 +9,7 @@ import { FinalCTA } from '../../sections/FinalCTA/FinalCTA';
 
 export const Home: React.FC = () => {
   useEffect(() => {
-    document.title = "Urban Marketing Enterprise LLC (UME) | We Make Brands Own the City";
+    document.title = "Urban Market Enterprise LLC (UME) | We Make Brands Own the City";
   }, []);
 
   return (

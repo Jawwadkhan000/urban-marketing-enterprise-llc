@@ -17,7 +17,7 @@ export const Contact: React.FC = () => {
   });
 
   useEffect(() => {
-    document.title = "Start Your Campaign | Urban Marketing Enterprise LLC (UME)";
+    document.title = "Start Your Campaign | Urban Market Enterprise LLC (UME)";
   }, []);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>) => {

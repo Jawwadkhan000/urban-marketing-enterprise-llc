@@ -6,7 +6,7 @@ import './About.css';
 
 export const About: React.FC = () => {
   useEffect(() => {
-    document.title = "About Us | Urban Marketing Enterprise LLC (UME)";
+    document.title = "About Us | Urban Market Enterprise LLC (UME)";
   }, []);
 
   return (
@@ -20,7 +20,7 @@ export const About: React.FC = () => {
             National scale execution.
           </h1>
           <p className="about-hero-lead">
-            Founded in 2014, Urban Marketing Enterprise LLC (UME) bridges the gap between grassroots street culture and high-ROI brand growth.
+            Founded in 2014, Urban Market Enterprise LLC (UME) bridges the gap between grassroots street culture and high-ROI brand growth.
           </p>
         </div>
       </section>

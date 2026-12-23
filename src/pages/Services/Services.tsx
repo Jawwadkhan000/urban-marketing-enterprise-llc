@@ -6,7 +6,7 @@ import './Services.css';
 
 export const Services: React.FC = () => {
   useEffect(() => {
-    document.title = "Services & Disciplines | Urban Marketing Enterprise LLC (UME)";
+    document.title = "Services & Disciplines | Urban Market Enterprise LLC (UME)";
   }, []);
 
   return (

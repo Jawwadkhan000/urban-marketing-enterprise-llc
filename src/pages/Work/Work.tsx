@@ -7,7 +7,7 @@ import './Work.css';
 
 export const Work: React.FC = () => {
   useEffect(() => {
-    document.title = "Case Studies & Work | Urban Marketing Enterprise LLC (UME)";
+    document.title = "Case Studies & Work | Urban Market Enterprise LLC (UME)";
   }, []);
 
   return (
